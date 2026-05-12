@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Maker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <main id="main"  >
+        <div id="select">
+            
+            <div class="utility-bar">
+                <button class="btn-icon" onclick="toggleTheme()" title="Toggle Theme">⏾</button>
+                <button class="btn-icon" style="flex-grow: 1; justify-content: center;" onclick="downloadHTML()">
+                    <span>Download HTML</span>
+                </button>
+            </div>
+
+            <section>
+                <h1>Headers</h1>
+                <div class="examples">
+                    <button onclick="applyCss(0,'header')">Minimalist</button>
+                    <button onclick="applyCss(1,'header')">Glassmorphic</button>
+                    <button onclick="applyCss(2,'header')">Technical</button>
+                    <button onclick="applyCss(3,'header')">Centered</button>
+                    <button onclick="applyCss(4,'header')">Design 5</button>
+                    <button onclick="applyCss(5,'header')">Design 6</button>
+                    <button onclick="applyCss(6,'header')">Design 7</button>
+                    <button onclick="applyCss(7,'header')">Design 8</button>
+                </div>
+            </section>
+
+            <section>
+                <h1>Hero Scenes</h1>
+                <div class="examples">
+                    <button onclick="applyCss(0,'hero')">Developer</button>
+                    <button onclick="applyCss(1,'hero')">Agency</button>
+                    <button onclick="applyCss(2,'hero')">Brutalist</button>
+                    <button onclick="applyCss(3,'hero')">Creative</button>
+                    <button onclick="applyCss(4,'hero')">Design 5</button>
+                    <button onclick="applyCss(5,'hero')">Design 6</button>
+                    <button onclick="applyCss(6,'hero')">Design 7</button>
+                    <button onclick="applyCss(7,'hero')">Design 8</button>
+                </div>
+            </section>
+
+            <section>
+                <h1>Experience</h1>
+                <div class="examples">
+                    <button onclick="applyCss(0,'experience')">Timeline</button>
+                    <button onclick="applyCss(1,'experience')">Grid</button>
+                    <button onclick="applyCss(2,'experience')">Numbered</button>
+                </div>
+            </section>
+
+            <section>
+                <h1>Projects</h1>
+                <div class="examples">
+                    <button onclick="applyCss(0,'project')">Card Deck</button>
+                    <button onclick="applyCss(1,'project')">Bento Grid</button>
+                    <button onclick="applyCss(2,'project')">List View</button>
+                </div>
+            </section>
+
+            <section>
+                <h1>Footers</h1>
+                <div class="examples">
+                    <button onclick="applyCss(0,'footer')">Social Grid</button>
+                    <button onclick="applyCss(1,'footer')">Minimal</button>
+                    <button onclick="applyCss(2,'footer')">Diagnostic</button>
+                    <button onclick="applyCss(3,'footer')">Split</button>
+                    <button onclick="applyCss(4,'footer')">Design 5</button>
+                    <button onclick="applyCss(5,'footer')">Design 6</button>
+                    <button onclick="applyCss(6,'footer')">Design 7</button>
+                    <button onclick="applyCss(7,'footer')">Design 8</button>
+                </div>
+            </section>
+        </div>
+        <div style="border: 2px solid black; width:75%; height: 98vh; overflow-y: scroll;border-radius: 5px;">
+            <div id="mainHtml" style="overflow-y: scroll; background-color: var(--nav-bg);">
+                <header></header>
+                <div id="home" class="hero"></div>
+                <div id="experience" class="experience" style="display: flex; align-items: center;"></div>
+                <div id="project" class="project" style="display: flex; align-items: center; justify-content: center; flex-direction: column;"></div>
+                <div class="footer" style="display: flex; align-items: center; justify-content: center; flex-direction: column;"></div>
+
+            </div>
+        </div>
+        
+    </main>
+    
+
+    <script type="module" src="script.js" ></script>
+</body>
+</html>
